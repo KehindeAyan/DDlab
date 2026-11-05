@@ -335,9 +335,13 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
   function sync(){var p=v.paused,l=L[document.documentElement.lang==='fr'?'fr':'en'];
     b.classList.toggle('is-paused',p); var lab=p?l[1]:l[0];
     b.setAttribute('aria-label',lab); b.setAttribute('data-en-attr-aria-label',p?L.en[1]:L.en[0]); b.setAttribute('data-fr-attr-aria-label',p?L.fr[1]:L.fr[0]);}
-  b.addEventListener('click',function(){ if(v.paused){var r=v.play(); if(r&&r.catch)r.catch(function(){});} else {v.pause();} });
-  v.addEventListener('play',sync); v.addEventListener('pause',sync);
-  var r=v.play(); if(r&&r.catch){r.catch(function(){sync();});}
+  // If the browser blocks autoplay (e.g. iPhone Low Power Mode), hide the video so Safari
+  // cannot draw its own centred play button; the still image underneath shows instead.
+  function hide(){v.style.visibility='hidden';sync();}
+  function show(){v.style.visibility='';}
+  b.addEventListener('click',function(){ if(v.paused){show();var r=v.play(); if(r&&r.catch)r.catch(hide);} else {v.pause();} });
+  v.addEventListener('playing',show); v.addEventListener('play',sync); v.addEventListener('pause',sync);
+  var r=v.play(); if(r&&r.catch){r.catch(hide);}
   new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   sync();
 })();
