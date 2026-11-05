@@ -1,8 +1,6 @@
-DDLab website
+DDLab Feed website
 
-Open index.html (French) in any browser. en.html is the English version.
-Keep the assets folder next to the two pages: images, the hero video, fonts, icons and share images all load from it.
-Everything works offline, fonts included.
-
-To publish: upload the whole folder as-is to any static host (e.g. Netlify, GitHub Pages).
-The share-preview and canonical links assume the site lives at https://feed.ddlab.dev/ ; if you use another domain, replace that address in both pages.
+One page: index.html. English by default; the EN · FR switch in the header changes language.
+Link straight to French with: https://feed.ddlab.dev/?lang=fr
+Keep the assets folder next to index.html: images, hero video, fonts, icons and share images load from it.
+Hosted on GitHub Pages (repository DDlab) at https://feed.ddlab.dev/
