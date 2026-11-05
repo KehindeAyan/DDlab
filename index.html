@@ -70,6 +70,15 @@ body.menu-open{overflow:hidden}
 body.menu-open #top{z-index:10}
 body.menu-open .site-hdr{position:fixed;top:0;left:0;right:0;max-width:none}
 @media (max-width: 880px){.desk-nav{display:none}.menu-btn{display:inline-flex}.hdr-right{gap:10px}.site-logo{font-size:19px}}
+
+.vid-btn{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border-radius:999px;border:1.5px solid rgba(255,248,238,.55);background:rgba(23,20,15,.35);color:#FFF8EE;cursor:pointer;padding:0;transition:border-color .2s,background .2s}
+.vid-btn:hover{border-color:#FFF8EE;background:rgba(23,20,15,.55)}
+.vid-btn:focus-visible{outline:2px solid #E2B76A;outline-offset:3px}
+.vid-btn .i-play{display:none}
+.vid-btn.is-paused .i-play{display:block}.vid-btn.is-paused .i-pause{display:none}
+video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-start-playback-button,video.hero-vid::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
+@media (prefers-reduced-motion: reduce){.vid-btn{display:none}}
+@media (max-width: 600px){.in3 > span{order:2;flex-basis:100%}.vid-btn{order:1}}
 </style>
 <div class="pat" style="color: #17140F; font-family: 'Zen Kaku Gothic New', system-ui, sans-serif; font-size: 17px; line-height: 1.8; letter-spacing: 0.01em">
 <section aria-label="Every root feeds twice" data-en-attr-aria-label="Every root feeds twice" data-fr-attr-aria-label="Rien ne se perd, tout se transforme" id="top" style="position: relative; isolation: isolate; overflow: hidden; min-height: clamp(620px, 64vw, 900px); background: #17140F; color: #FFF8EE; display: flex; flex-direction: column">
@@ -105,7 +114,7 @@ body.menu-open .site-hdr{position:fixed;top:0;left:0;right:0;max-width:none}
 <div class="in in3" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-top: 8px">
 <a class="btn" data-en="Request a sample" data-fr="Demander un échantillon" href="#contact" style="background: #FFF8EE; color: #17140F; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request a sample</a>
 <span data-en-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Pilot batches delivered · Commercial plant in 2027' data-fr-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Lots pilotes livrés · Usine commerciale en 2027' style="display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 0.06em; color: #EDE4D4"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"></span>Pilot batches delivered · Commercial plant in 2027</span>
-</div>
+<button aria-label="Pause background video" class="vid-btn" data-en-attr-aria-label="Pause background video" data-fr-attr-aria-label="Mettre la vidéo en pause" type="button"><svg aria-hidden="true" class="i-pause" fill="currentColor" height="16" viewbox="0 0 16 16" width="16"><rect height="11" rx="1" width="3" x="3.5" y="2.5"></rect><rect height="11" rx="1" width="3" x="9.5" y="2.5"></rect></svg><svg aria-hidden="true" class="i-play" fill="currentColor" height="16" viewbox="0 0 16 16" width="16"><path d="M5 2.8v10.4a.8.8 0 0 0 1.2.7l8.3-5.2a.8.8 0 0 0 0-1.4L6.2 2.1A.8.8 0 0 0 5 2.8z"></path></svg></button></div>
 </div>
 </section>
 <div style="position: relative; z-index: 1; max-width: 1280px; margin: -120px auto 0; box-sizing: border-box; padding: 0 clamp(0px, 2vw, 24px)">
@@ -316,6 +325,21 @@ body.menu-open .site-hdr{position:fixed;top:0;left:0;right:0;max-width:none}
   menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){setMenu(false);btn.focus();}});
   window.addEventListener('resize',function(){if(window.innerWidth>880&&!menu.hidden){setMenu(false);}});
+})();
+</script><script>
+(function(){
+  var v=document.querySelector('video.hero-vid'), b=document.querySelector('.vid-btn');
+  if(!v||!b)return;
+  v.removeAttribute('controls'); v.disablePictureInPicture=true;
+  var L={en:['Pause background video','Play background video'],fr:['Mettre la vidéo en pause','Lire la vidéo']};
+  function sync(){var p=v.paused,l=L[document.documentElement.lang==='fr'?'fr':'en'];
+    b.classList.toggle('is-paused',p); var lab=p?l[1]:l[0];
+    b.setAttribute('aria-label',lab); b.setAttribute('data-en-attr-aria-label',p?L.en[1]:L.en[0]); b.setAttribute('data-fr-attr-aria-label',p?L.fr[1]:L.fr[0]);}
+  b.addEventListener('click',function(){ if(v.paused){var r=v.play(); if(r&&r.catch)r.catch(function(){});} else {v.pause();} });
+  v.addEventListener('play',sync); v.addEventListener('pause',sync);
+  var r=v.play(); if(r&&r.catch){r.catch(function(){sync();});}
+  new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  sync();
 })();
 </script></body>
 </html>
