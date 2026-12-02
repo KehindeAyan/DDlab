@@ -3,9 +3,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>DDLab Feed · Circular feed ingredients from Côte d'Ivoire</title>
+<title>DDLab Feed · Local feed ingredients from Côte d'Ivoire</title>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="DDLab turns cassava peel into a safe, consistent feed ingredient for West African feed mills." name="description"/>
+<meta content="DDLab Ivoire turns Côte d'Ivoire's agro-processing co-products into tested, traceable feed ingredients, starting with cassava peel." name="description"/>
 <meta content="#17140F" name="theme-color"/>
 <link href="https://feed.ddlab.dev/" rel="canonical"/>
 
@@ -16,8 +16,8 @@
 <meta content="website" property="og:type"/>
 <meta content="DDLab Feed" property="og:site_name"/>
 <meta content="en_US" property="og:locale"/><meta content="fr_CI" property="og:locale:alternate"/>
-<meta content="DDLab Feed · Circular feed ingredients from Côte d'Ivoire" property="og:title"/>
-<meta content="DDLab turns cassava peel into a safe, consistent feed ingredient for West African feed mills." property="og:description"/>
+<meta content="DDLab Feed · Local feed ingredients from Côte d'Ivoire" property="og:title"/>
+<meta content="DDLab Ivoire turns Côte d'Ivoire's agro-processing co-products into tested, traceable feed ingredients, starting with cassava peel." property="og:description"/>
 <meta content="https://feed.ddlab.dev/" property="og:url"/>
 <meta content="https://feed.ddlab.dev/assets/og-en.jpg" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
@@ -42,6 +42,10 @@ a{color:#17140F}a:hover{color:#A8432B}
 .curl path{stroke-dasharray:1;stroke-dashoffset:1;animation:curlIn 1.8s cubic-bezier(.2,.7,.2,1) .2s forwards}
 }
 @media (prefers-reduced-motion: reduce){.hero-vid{display:none}}
+h1,h2,section p[style*="font-weight: 700"]{text-wrap:balance}
+.stats4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+@media (max-width:1000px){.stats4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.loop{grid-template-columns:1fr!important;gap:0!important}.loop li{padding-bottom:20px}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes heroIn{from{transform:scale(1.06)}to{transform:none}}
 @keyframes curlIn{to{stroke-dashoffset:0}}
@@ -51,7 +55,7 @@ a{color:#17140F}a:hover{color:#A8432B}
 .hdr-right{display:flex;align-items:center;gap:20px}
 .desk-nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500;letter-spacing:.04em}
 .desk-nav a{color:#FFF8EE;text-decoration:none}
-.desk-nav .nav-pill{background:#FFF8EE;color:#17140F;padding:10px 22px;border-radius:999px;font-weight:700}
+.nav-pill{color:#17140F;text-decoration:none;font-size:15px;letter-spacing:.04em;background:#FFF8EE;color:#17140F;padding:10px 22px;border-radius:999px;font-weight:700}
 .lang-toggle{display:flex;align-items:center;gap:6px;background:none;border:1px solid rgba(255,248,238,.45);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font:inherit;font-size:13px;font-weight:700;letter-spacing:.06em;color:rgba(255,248,238,.6);transition:border-color .2s}
 .lang-toggle:hover{border-color:#FFF8EE}
 .lang-toggle .active{color:#FFF8EE}
@@ -69,7 +73,7 @@ a{color:#17140F}a:hover{color:#A8432B}
 body.menu-open{overflow:hidden}
 body.menu-open #top{z-index:10}
 body.menu-open .site-hdr{position:fixed;top:0;left:0;right:0;max-width:none}
-@media (max-width: 880px){.desk-nav{display:none}.menu-btn{display:inline-flex}.hdr-right{gap:10px}.site-logo{font-size:19px}}
+@media (max-width: 880px){.desk-nav,.nav-pill{display:none}.menu-btn{display:inline-flex}.hdr-right{gap:10px}.site-logo{font-size:19px}}
 
 .vid-btn{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;flex:none;border-radius:999px;border:1.5px solid rgba(255,248,238,.55);background:rgba(23,20,15,.35);color:#FFF8EE;cursor:pointer;padding:0;transition:border-color .2s,background .2s}
 .vid-btn:hover{border-color:#FFF8EE;background:rgba(23,20,15,.55)}
@@ -81,7 +85,7 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 @media (max-width: 600px){.in3 > span{order:2;flex-basis:100%}.vid-btn{order:1}}
 </style>
 <div class="pat" style="color: #17140F; font-family: 'Zen Kaku Gothic New', system-ui, sans-serif; font-size: 17px; line-height: 1.8; letter-spacing: 0.01em">
-<section aria-label="Every root feeds twice" data-en-attr-aria-label="Every root feeds twice" data-fr-attr-aria-label="Rien ne se perd, tout se transforme" id="top" style="position: relative; isolation: isolate; overflow: hidden; min-height: clamp(620px, 64vw, 900px); background: #17140F; color: #FFF8EE; display: flex; flex-direction: column">
+<section aria-label="Every harvest feeds twice" data-en-attr-aria-label="Every harvest feeds twice" data-fr-attr-aria-label="Chaque récolte nourrit deux fois" id="top" style="position: relative; isolation: isolate; overflow: hidden; min-height: clamp(620px, 64vw, 900px); background: #17140F; color: #FFF8EE; display: flex; flex-direction: column">
 <img alt="Freshly harvested cassava roots on red soil at golden hour" class="hero-img" data-en-attr-alt="Freshly harvested cassava roots on red soil at golden hour" data-fr-attr-alt="Racines de manioc fraîchement récoltées sur sol rouge, au soleil couchant" src="assets/hero-roots.jpg" style="position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%"/>
 <video aria-hidden="true" autoplay="" class="hero-vid" loop="" muted="" playsinline="" poster="assets/hero-roots.jpg" preload="auto" style="position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%"><source src="assets/hero-loop.mp4" type="video/mp4"/></video>
 <div aria-hidden="true" style="position: absolute; z-index: -1; inset: 0; background: linear-gradient(to top, rgba(14,11,8,0.86) 0%, rgba(14,11,8,0.45) 42%, rgba(14,11,8,0.15) 70%, rgba(14,11,8,0.45) 100%)"></div>
@@ -92,10 +96,10 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <a data-en="Products" data-fr="Produits" href="#products">Products</a>
 <a data-en="Quality" data-fr="Qualité" href="#quality">Quality</a>
 <a data-en="Approach" data-fr="Approche" href="#approach">Approach</a>
-<a data-en="Partners" data-fr="Partenaires" href="#investors">Partners</a>
-<a class="btn nav-pill" data-en="Contact" data-fr="Contact" href="#contact">Contact</a>
+<a data-en="Partners" data-fr="Partenaires" href="#partners">Partners</a>
 </nav>
 <button aria-label="Switch language / Changer de langue" class="lang-toggle" type="button"><span class="lang-en active">EN</span><span class="lang-sep">·</span><span class="lang-fr">FR</span></button>
+<a class="btn nav-pill" data-en="Contact" data-fr="Contact" href="#contact">Contact</a>
 <button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="menu-btn" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path class="mb-l1" d="M4 7h16"></path><path class="mb-l2" d="M4 12h16"></path><path class="mb-l3" d="M4 17h16"></path></svg></button>
 </div>
 </header><div class="mobile-menu" hidden="" id="mobile-menu">
@@ -103,17 +107,17 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <a data-en="Products" data-fr="Produits" href="#products">Products</a>
 <a data-en="Quality" data-fr="Qualité" href="#quality">Quality</a>
 <a data-en="Approach" data-fr="Approche" href="#approach">Approach</a>
-<a data-en="Partners" data-fr="Partenaires" href="#investors">Partners</a>
+<a data-en="Partners" data-fr="Partenaires" href="#partners">Partners</a>
 <a class="mm-cta" data-en="Contact us" data-fr="Nous contacter" href="#contact">Contact us</a>
 </nav>
 </div>
 <div style="margin-top: auto; width: 100%; max-width: 1280px; margin-left: auto; margin-right: auto; box-sizing: border-box; padding: 0 clamp(24px, 4vw, 48px) clamp(160px, 14vw, 200px); display: flex; flex-direction: column; gap: 28px">
-<p class="in" data-en="CIRCULAR FEED INGREDIENTS · CÔTE D'IVOIRE" data-fr="ALIMENTATION ANIMALE CIRCULAIRE · CÔTE D'IVOIRE" style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; color: #E2B76A">CIRCULAR FEED INGREDIENTS · CÔTE D'IVOIRE</p>
-<h1 class="in in1" data-en="Every root feeds twice." data-en-attr-style="margin: 0; font-weight: 900; font-size: clamp(52px, 9vw, 136px); line-height: 0.98; letter-spacing: -0.02em; max-width: 1100px" data-fr="Rien ne se perd. Tout se transforme." data-fr-attr-style="margin: 0; font-weight: 900; font-size: clamp(44px, 7.2vw, 112px); line-height: 1; letter-spacing: -0.02em; max-width: 1100px" style="margin: 0; font-weight: 900; font-size: clamp(52px, 9vw, 136px); line-height: 0.98; letter-spacing: -0.02em; max-width: 1100px">Every root feeds twice.</h1>
-<p class="in in2" data-en="Côte d'Ivoire grows 8.4 million tonnes of cassava a year. DDLab turns the peel into safe, consistent animal feed." data-fr="La Côte d'Ivoire produit 8,4 millions de tonnes de manioc par an. DDLab transforme les épluchures en aliment pour animaux, sûr et régulier." style="margin: 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.7; color: #EDE4D4; max-width: 600px">Côte d'Ivoire grows 8.4 million tonnes of cassava a year. DDLab turns the peel into safe, consistent animal feed.</p>
+<p class="in" data-en="FEED INGREDIENTS · CÔTE D'IVOIRE" data-fr="INGRÉDIENTS POUR L'ALIMENTATION ANIMALE · CÔTE D'IVOIRE" style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; color: #E2B76A">FEED INGREDIENTS · CÔTE D'IVOIRE</p>
+<h1 class="in in1" data-en="Every harvest feeds twice." data-fr="Chaque récolte nourrit deux fois." style="margin: 0; font-weight: 900; font-size: clamp(52px, 9vw, 136px); line-height: 0.98; letter-spacing: -0.02em; max-width: 1100px">Every harvest feeds twice.</h1>
+<p class="in in2" data-en="We turn what processing leaves behind into tested feed ingredients. Starting with cassava peel." data-fr="Nous transformons ce que la transformation laisse de côté en ingrédients testés. En commençant par l'épluchure de manioc." style="margin: 0; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.7; color: #EDE4D4; max-width: 600px">We turn what processing leaves behind into tested feed ingredients. Starting with cassava peel.</p>
 <div class="in in3" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-top: 8px">
 <a class="btn" data-en="Request a sample" data-fr="Demander un échantillon" href="#contact" style="background: #FFF8EE; color: #17140F; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request a sample</a>
-<span data-en-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Pilot batches delivered · Commercial plant in 2027' data-fr-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Lots pilotes livrés · Usine commerciale en 2027' style="display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 0.06em; color: #EDE4D4"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"></span>Pilot batches delivered · Commercial plant in 2027</span>
+<span data-en-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Pilot batches delivered. Scaling up in 2027.' data-fr-html='&lt;span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"&gt;&lt;/span&gt;Lots pilotes livrés. Montée en puissance en 2027.' style="display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 0.06em; color: #EDE4D4"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9FCF8C; display: inline-block"></span>Pilot batches delivered. Scaling up in 2027.</span>
 <button aria-label="Pause background video" class="vid-btn" data-en-attr-aria-label="Pause background video" data-fr-attr-aria-label="Mettre la vidéo en pause" type="button"><svg aria-hidden="true" class="i-pause" fill="currentColor" height="16" viewbox="0 0 16 16" width="16"><rect height="11" rx="1" width="3" x="3.5" y="2.5"></rect><rect height="11" rx="1" width="3" x="9.5" y="2.5"></rect></svg><svg aria-hidden="true" class="i-play" fill="currentColor" height="16" viewbox="0 0 16 16" width="16"><path d="M5 2.8v10.4a.8.8 0 0 0 1.2.7l8.3-5.2a.8.8 0 0 0 0-1.4L6.2 2.1A.8.8 0 0 0 5 2.8z"></path></svg></button></div>
 </div>
 </section>
@@ -122,11 +126,12 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(24px, 4vw, 48px) clamp(96px, 10vw, 144px); display: flex; flex-wrap: wrap; gap: 32px 64px">
 <p data-en="01 / THE PROBLEM" data-fr="01 / LE PROBLÈME" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">01 / THE PROBLEM</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
-<h2 data-en="The feed is already here. We throw it away." data-fr="L'aliment est déjà là. On le jette." id="h-problem" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em; max-width: 820px">The feed is already here. We throw it away.</h2>
-<p data-en="Every day, cassava peel is dumped or burned across Côte d'Ivoire. Meanwhile, feed mills depend on maize and soya, often imported and priced on world markets." data-fr="Chaque jour, des épluchures de manioc sont jetées ou brûlées partout en Côte d'Ivoire. Pendant ce temps, les provenderies dépendent du maïs et du soja, souvent importés, au prix du marché mondial." style="margin: 0; color: #554C42; max-width: 580px">Every day, cassava peel is dumped or burned across Côte d'Ivoire. Meanwhile, feed mills depend on maize and soya, often imported and priced on world markets.</p>
+<h2 data-en="The feed is already here. We're throwing it away." data-fr="L'aliment est déjà là. On le jette." id="h-problem" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em; max-width: 820px">The feed is already here. We're throwing it away.</h2>
+<p data-en="Feed mills in Côte d'Ivoire rely on maize and soy, much of it imported and priced on world markets. Meanwhile peels, husks and fruit residues from local processing are dumped or burned. Cassava peel alone runs to more than a million tonnes a year." data-fr="Les provenderies ivoiriennes dépendent du maïs et du soja, souvent importés et payés aux prix mondiaux. Pendant ce temps, épluchures, coques et résidus de fruits issus de la transformation locale sont jetés ou brûlés. L'épluchure de manioc représente à elle seule plus d'un million de tonnes par an." style="margin: 0; color: #554C42; max-width: 600px">Feed mills in Côte d'Ivoire rely on maize and soy, much of it imported and priced on world markets. Meanwhile peels, husks and fruit residues from local processing are dumped or burned. Cassava peel alone runs to more than a million tonnes a year.</p>
+<p data-en="Côte d'Ivoire targets 65% self-sufficiency in animal and fish production, and every local ingredient counts." data-fr="La Côte d'Ivoire vise 65 % d'autosuffisance en productions animales et halieutiques, et chaque ingrédient local compte." style="margin: 0; color: #554C42; max-width: 600px">Côte d'Ivoire targets 65% self-sufficiency in animal and fish production, and every local ingredient counts.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; padding-top: 8px">
-<div style="border-top: 2px solid #17140F; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="65%" data-fr="65 %" style="font-size: clamp(44px, 5vw, 68px); font-weight: 500; line-height: 1.1">65%</span><span data-en="Maize share of a poultry ration, at most" data-fr="Part du maïs dans un aliment volaille, au maximum" style="font-size: 15px; color: #554C42">Maize share of a poultry ration, at most</span></div>
-<div style="border-top: 2px solid #A8432B; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="15%" data-fr="15 %" style="font-size: clamp(44px, 5vw, 68px); font-weight: 500; line-height: 1.1; color: #A8432B">15%</span><span data-en="Of that maize, replaceable by processed peel" data-fr="De ce maïs, remplaçable par l'épluchure transformée" style="font-size: 15px; color: #554C42">Of that maize, replaceable by processed peel</span></div>
+<div style="border-top: 2px solid #17140F; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="1M+ t" data-fr="1 Mt+" style="font-size: clamp(44px, 5vw, 68px); font-weight: 500; line-height: 1.1">1M+ t</span><span data-en="Cassava peel a year in Côte d'Ivoire, mostly unused" data-fr="D'épluchures de manioc par an en Côte d'Ivoire, en grande partie inutilisées" style="font-size: 15px; color: #554C42">Cassava peel a year in Côte d'Ivoire, mostly unused</span></div>
+<div style="border-top: 2px solid #A8432B; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 5vw, 68px); font-weight: 500; line-height: 1.1; color: #A8432B">150 kg</span><span data-en="Of maize per tonne of broiler feed, replaced by cassava peel meal in published trials, with equal or better growth" data-fr="De maïs par tonne d'aliment poulet de chair, remplacés par la farine d'épluchure dans des essais publiés, à croissance égale ou meilleure" style="font-size: 15px; color: #554C42">Of maize per tonne of broiler feed, replaced by cassava peel meal in published trials, with equal or better growth</span></div>
 </div>
 <img alt="A heap of discarded cassava peel at the edge of a processing yard" data-en-attr-alt="A heap of discarded cassava peel at the edge of a processing yard" data-fr-attr-alt="Un tas d'épluchures de manioc abandonnées en bordure d'atelier" src="assets/peel-heap.jpg" style="margin-top: 24px; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block"/>
 </div>
@@ -137,11 +142,11 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
 <p data-en="02 / THE LOOP" data-fr="02 / LA BOUCLE" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">02 / THE LOOP</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 56px">
-<h2 data-en="From waste to feed." data-fr="Du déchet à l'aliment." id="h-loop" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">From waste to feed.</h2>
-<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 32px 24px">
+<h2 data-en="From peel to feed." data-fr="De l'épluchure à l'aliment." id="h-loop" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">From peel to feed.</h2>
+<ol class="loop" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 32px 24px">
 <li style="border-top: 2px solid rgba(23,20,15,0.25); padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #6B6257">01</span><span data-en="Cassava" data-fr="Manioc" style="font-size: 18px; font-weight: 700">Cassava</span><span data-en="Made into attiéké and gari" data-fr="Transformé en attiéké et gari" style="font-size: 14px; line-height: 1.7; color: #554C42">Made into attiéké and gari</span></li>
-<li style="border-top: 3px solid #C9902E; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #8E6420">02</span><span data-en="Peel" data-fr="Épluchures" style="font-size: 18px; font-weight: 700">Peel</span><span data-en="A daily waste stream" data-fr="Un déchet quotidien" style="font-size: 14px; line-height: 1.7; color: #554C42">A daily waste stream</span></li>
-<li style="border-top: 3px solid #A8432B; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #A8432B">03</span><span style="font-size: 18px; font-weight: 900">DDLab</span><span data-en="Cleaned, dried, tested" data-fr="Nettoyées, séchées, contrôlées" style="font-size: 14px; line-height: 1.7; color: #554C42">Cleaned, dried, tested</span></li>
+<li style="border-top: 3px solid #C9902E; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #8E6420">02</span><span data-en="Peel" data-fr="Épluchures" style="font-size: 18px; font-weight: 700">Peel</span><span data-en="A daily co-product" data-fr="Un co-produit quotidien" style="font-size: 14px; line-height: 1.7; color: #554C42">A daily co-product</span></li>
+<li style="border-top: 3px solid #A8432B; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #A8432B">03</span><span style="font-size: 18px; font-weight: 900">DDLab Feed</span><span data-en="Cleaned, dried, tested" data-fr="Nettoyées, séchées, contrôlées" style="font-size: 14px; line-height: 1.7; color: #554C42">Cleaned, dried, tested</span></li>
 <li style="border-top: 2px solid rgba(23,20,15,0.25); padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #6B6257">04</span><span data-en="Feed mills" data-fr="Provenderies" style="font-size: 18px; font-weight: 700">Feed mills</span><span data-en="Blended into rations" data-fr="Intégrées aux formules" style="font-size: 14px; line-height: 1.7; color: #554C42">Blended into rations</span></li>
 <li style="border-top: 3px solid #4F7A43; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #3F6B35">05</span><span data-en="Poultry and livestock" data-fr="Volailles et bétail" style="font-size: 18px; font-weight: 700">Poultry and livestock</span><span data-en="Local protein" data-fr="Des protéines locales" style="font-size: 14px; line-height: 1.7; color: #554C42">Local protein</span></li>
 </ol>
@@ -173,7 +178,7 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <div style="display: flex; flex-direction: column; gap: 14px">
 <img alt="Feed sacks stacked on pallets in a dry warehouse" data-en-attr-alt="Feed sacks stacked on pallets in a dry warehouse" data-fr-attr-alt="Sacs d'aliment empilés sur palettes en entrepôt" src="assets/feed-sacks.jpg" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block"/>
 <h3 data-en-html='HQCP mash &lt;span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #FFF8EE; background: #A8432B; padding: 3px 10px; border-radius: 999px; margin-left: 8px; vertical-align: middle"&gt;COMING&lt;/span&gt;' data-fr-html='Farine HQCP &lt;span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #FFF8EE; background: #A8432B; padding: 3px 10px; border-radius: 999px; margin-left: 8px; vertical-align: middle"&gt;À VENIR&lt;/span&gt;' style="margin: 12px 0 0; font-size: 22px; font-weight: 700">HQCP mash <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #FFF8EE; background: #A8432B; padding: 3px 10px; border-radius: 999px; margin-left: 8px; vertical-align: middle">COMING</span></h3>
-<p data-en="Finer, based on an ILRI-validated method." data-fr="Plus fine, selon une méthode validée par l'ILRI." style="margin: 0; color: #554C42">Finer, based on an ILRI-validated method.</p>
+<p data-en="Finer, made with a scientifically validated method." data-fr="Plus fine, selon une méthode scientifiquement validée." style="margin: 0; color: #554C42">Finer, made with a scientifically validated method.</p>
 </div>
 </div>
 </div>
@@ -189,17 +194,16 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <div style="border-top: 2px solid #E2B76A; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(44px, 5vw, 68px); font-weight: 500; line-height: 1.1">0 ppb</span><span data-en="Aflatoxin in HQCP, against up to 22 ppb" data-fr="Aflatoxines dans l'HQCP, contre jusqu'à 22 ppb" style="font-size: 15px; color: #C9C0B2">Aflatoxin in HQCP, against up to 22 ppb</span></div>
 </div>
 <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 24px; font-size: 15px; color: #E4DCCE">
-<li data-en="Moisture below 12%" data-fr="Humidité inférieure à 12 %" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Moisture below 12%</li>
-<li data-en="Dry matter above 88%" data-fr="Matière sèche supérieure à 88 %" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Dry matter above 88%</li>
-<li data-en="Foreign matter 2% or less" data-fr="Corps étrangers 2 % maximum" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Foreign matter 2% or less</li>
+<li data-en="Moisture below 12%" data-fr="Humidité inférieure à 12 %" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Moisture below 12%</li>
+<li data-en="Dry matter above 88%" data-fr="Matière sèche supérieure à 88 %" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Dry matter above 88%</li>
+<li data-en="Foreign matter 2% or less" data-fr="Corps étrangers 2 % maximum" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Foreign matter 2% or less</li>
 <li data-en="Cyanide-tested, every batch" data-fr="Contrôle cyanure, chaque lot" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Cyanide-tested, every batch</li>
 <li data-en="Batch-numbered and traceable" data-fr="Lots numérotés et traçables" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Batch-numbered and traceable</li>
 <li data-en="Documented procedures" data-fr="Procédures documentées" style="border-top: 1px solid rgba(255,248,238,0.16); padding: 16px 0">Documented procedures</li>
 </ul>
-<p data-en="Safety isn't a feature of the product. It is the product." data-fr="La sécurité n'est pas une option du produit. C'est le produit." style="margin: 0; font-size: clamp(22px, 2.2vw, 28px); font-weight: 700; line-height: 1.5; max-width: 760px">Safety isn't a feature of the product. It is the product.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
-<a class="btn" data-en="Request the spec sheet" data-en-attr-href="mailto:sales@ddlab.dev?subject=Spec%20sheet%20request" data-fr="Demander la fiche technique" data-fr-attr-href="mailto:sales@ddlab.dev?subject=Demande%20de%20fiche%20technique" href="mailto:sales@ddlab.dev?subject=Spec%20sheet%20request" style="background: #FFF8EE; color: #17140F; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request the spec sheet</a>
-<span data-en="Lab figures are ILRI data for HQCP. DDLab batch results will be published as production begins." data-fr="Chiffres de laboratoire : données ILRI pour l'HQCP. Les résultats des lots DDLab seront publiés dès le démarrage de la production." style="font-size: 13px; color: #A79E91; max-width: 440px">Lab figures are ILRI data for HQCP. DDLab batch results will be published as production begins.</span>
+<a class="btn" data-en="Request the spec sheet" data-fr="Demander la fiche technique" href="mailto:hello@ddlab.dev?subject=Spec%20sheet%20request" style="background: #FFF8EE; color: #17140F; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request the spec sheet</a>
+<span data-en="Lab figures are published reference data for HQCP. Our batch results will be published as production scales." data-fr="Chiffres de laboratoire : données de référence publiées pour l'HQCP. Les résultats de nos lots seront publiés au fil de la production." style="font-size: 13px; color: #A79E91; max-width: 440px">Lab figures are published reference data for HQCP. Our batch results will be published as production scales.</span>
 </div>
 </div>
 </div>
@@ -208,45 +212,51 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
 <p data-en="05 / APPROACH" data-fr="05 / APPROCHE" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">05 / APPROACH</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 56px">
-<h2 data-en="From processing yard to feed mill." data-fr="De l'atelier à la provenderie." id="h-approach" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">From processing yard to feed mill.</h2>
+<h2 data-en="Close to the source." data-fr="Au plus près de la source." id="h-approach" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">Close to the source.</h2>
 <img alt="Hands peeling a cassava root over a basin" data-en-attr-alt="Hands peeling a cassava root over a basin" data-fr-attr-alt="Mains épluchant une racine de manioc au-dessus d'une bassine" src="assets/hands-peeling.jpg" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block"/>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px">
 <li style="border-top: 2px solid #17140F; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="Source" data-fr="Approvisionner" style="font-size: 18px; font-weight: 700">Source</span><span data-en="Directly from attiéké processors." data-fr="Directement auprès des productrices d'attiéké." style="color: #554C42">Directly from attiéké processors.</span></li>
 <li style="border-top: 2px solid #17140F; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="Process" data-fr="Transformer" style="font-size: 18px; font-weight: 700">Process</span><span data-en="Mechanised, documented, controlled." data-fr="Un procédé mécanisé, documenté, maîtrisé." style="color: #554C42">Mechanised, documented, controlled.</span></li>
 <li style="border-top: 2px solid #17140F; padding-top: 20px; display: flex; flex-direction: column; gap: 6px"><span data-en="Release" data-fr="Contrôler" style="font-size: 18px; font-weight: 700">Release</span><span data-en="Every batch tested and traced before it ships." data-fr="Chaque lot analysé et tracé avant expédition." style="color: #554C42">Every batch tested and traced before it ships.</span></li>
 </ol>
-<p data-en="Grown here. Made here. Sold here. Our supply never waits on a ship or a world price." data-fr="Produit ici. Transformé ici. Vendu ici. Notre approvisionnement n'attend ni bateau ni cours mondial." style="margin: 0; font-size: clamp(22px, 2.2vw, 28px); font-weight: 700; line-height: 1.5; max-width: 760px">Grown here. Made here. Sold here. Our supply never waits on a ship or a world price.</p>
+<p data-en="Grown here. Made here. Sold here." data-fr="Produit ici. Transformé ici. Vendu ici." style="margin: 0; font-size: clamp(22px, 2.2vw, 28px); font-weight: 700; line-height: 1.5; max-width: 760px">Grown here. Made here. Sold here.</p>
+<p data-en="A local supply chain, far less exposed to freight, currency and import swings." data-fr="Une chaîne locale, bien moins exposée au fret, au change et aux importations." style="margin: -40px 0 0; color: #554C42; max-width: 600px">A local supply chain, far less exposed to freight, currency and import swings.</p>
 </div>
-</div>
-</section>
-<section aria-label="Every tonne we sell" data-en-attr-aria-label="Every tonne we sell" data-fr-attr-aria-label="Chaque tonne vendue" style="background: #7FAF6E; color: #17140F; position: relative; isolation: isolate; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; z-index: -1; right: clamp(16px, 6vw, 96px); top: 50%; width: 220px; height: 200px; margin-top: -100px; pointer-events: none; opacity: 0.55">
-<svg fill="none" height="88" stroke="#2F5228" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" style="position: absolute; top: 0; right: 0" viewbox="0 0 40 40" width="88"><path d="M4 31 C 6 13, 22 4, 32 10 C 40 15, 34 29, 24 28 C 16 27, 17 17, 24 17 C 28 17, 29 22, 26 23"></path></svg>
-<svg fill="none" height="56" stroke="#2F5228" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" style="position: absolute; top: 120px; right: 120px" viewbox="0 0 40 40" width="56"><path d="M2 22 C 10 6, 24 6, 30 15 C 34 22, 27 28, 21 23"></path></svg>
-<svg fill="none" height="36" stroke="#2F5228" stroke-linecap="round" stroke-width="3" style="position: absolute; top: 40px; right: 150px" viewbox="0 0 40 40" width="36"><path d="M4 26 C 12 18, 22 18, 34 9"></path></svg>
-</div>
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 11vw, 160px) clamp(24px, 4vw, 48px)">
-<p data-en="Every tonne we sell is waste that never rots." data-fr="Chaque tonne vendue est un déchet qui ne pourrira jamais." style="margin: 0; font-size: clamp(28px, 3.6vw, 50px); font-weight: 700; line-height: 1.3; max-width: 880px">Every tonne we sell is waste that never rots.</p>
 </div>
 </section>
 <section aria-labelledby="h-impact">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
 <p style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">06 / IMPACT</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 56px">
-<h2 data-en="Every tonne counts twice." data-fr="Chaque tonne compte deux fois." id="h-impact" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">Every tonne counts twice.</h2>
+<h2 data-en="Value at every step." data-fr="De la valeur à chaque étape." id="h-impact" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">Value at every step.</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px">
 <div style="border-top: 3px solid #C9902E; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span data-en="Processors" data-fr="Productrices" style="font-size: 18px; font-weight: 700">Processors</span><span data-en="Income instead of a cost." data-fr="Un revenu à la place d'un coût." style="color: #554C42">Income instead of a cost.</span></div>
 <div style="border-top: 3px solid #A8432B; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span data-en="Feed mills" data-fr="Provenderies" style="font-size: 18px; font-weight: 700">Feed mills</span><span data-en="A local ingredient, paid in CFA." data-fr="Un ingrédient local, payé en FCFA." style="color: #554C42">A local ingredient, paid in CFA.</span></div>
-<div style="border-top: 3px solid #4F7A43; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span data-en="Environment" data-fr="Environnement" style="font-size: 18px; font-weight: 700">Environment</span><span data-en="Less dumping and burning." data-fr="Moins de dépôts et de brûlage." style="color: #554C42">Less dumping and burning.</span></div>
+<div style="border-top: 3px solid #4F7A43; padding-top: 19px; display: flex; flex-direction: column; gap: 6px"><span data-en="Environment" data-fr="Environnement" style="font-size: 18px; font-weight: 700">Environment</span><span data-en="Fewer heaps left to rot." data-fr="Moins de tas laissés à pourrir." style="color: #554C42">Fewer heaps left to rot.</span></div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div class="stats4">
 <div style="display: flex; flex-direction: column; gap: 6px"><span data-en="3,000+ t" data-fr="3 000+ t" style="font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; line-height: 1.1; white-space: nowrap">3,000+ t</span><span data-en="Peel diverted from dumping, Year 1 target" data-fr="Épluchures détournées des décharges, objectif année 1" style="font-size: 15px; color: #554C42">Peel diverted from dumping, Year 1 target</span></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><span data-en="A price" data-fr="Un prix" style="font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; line-height: 1.1; white-space: nowrap">A price</span><span data-en="Peel had no price. Now it does." data-fr="L'épluchure n'avait pas de prix. Maintenant, si." style="font-size: 15px; color: #554C42">Peel had no price. Now it does.</span></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; line-height: 1.1; white-space: nowrap">&lt; 100 km</span><span data-en="From processing yard to feed mill" data-fr="De l'atelier à la provenderie" style="font-size: 15px; color: #554C42">From processing yard to feed mill</span></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><span data-en="100%" data-fr="100 %" style="font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; line-height: 1.1; white-space: nowrap">100%</span><span data-en="Of batches tested before release" data-fr="Des lots analysés avant expédition" style="font-size: 15px; color: #554C42">Of batches tested before release</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><span data-en="100%" data-fr="100 %" style="font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; line-height: 1.1; white-space: nowrap">100%</span><span data-en="Of batches tested before release" data-fr="Des lots analysés avant expédition" style="font-size: 15px; color: #554C42">Of batches tested before release</span></div>
 </div>
 <p data-en="Year 1 commitments." data-fr="Engagements de la première année." style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: #6B6257">Year 1 commitments.</p>
 <img alt="A cassava field at golden hour in southern Côte d'Ivoire" data-en-attr-alt="A cassava field at golden hour in southern Côte d'Ivoire" data-fr-attr-alt="Un champ de manioc au soleil couchant, dans le sud de la Côte d'Ivoire" src="assets/cassava-field.jpg" style="width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 6px; display: block"/>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-next" id="next" style="border-top: 1px solid rgba(23,20,15,0.12)">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
+<p data-en="07 / WHAT'S NEXT" data-fr="07 / LA SUITE" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">07 / WHAT'S NEXT</p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<h2 data-en="One dryer. More co-products." data-fr="Un séchoir. Plus de co-produits." id="h-next" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">One dryer. More co-products.</h2>
+<p data-en="Cassava peel is our first ingredient, not our last. Once Phase 1 meets its targets, the same drying and milling line will take other agro-processing co-products whose seasons fill the year, such as pineapple residue and brewery spent grain. Each new ingredient gets its own specification and buyer sign-off before sale." data-fr="L'épluchure de manioc est notre premier ingrédient, pas le dernier. Quand la phase 1 aura atteint ses objectifs, la même ligne de séchage et de broyage traitera d'autres co-produits agro-industriels dont les saisons se complètent, comme les résidus d'ananas et les drêches de brasserie. Chaque nouvel ingrédient aura sa propre spécification et la validation de l'acheteur avant toute vente." style="margin: 0; color: #554C42; max-width: 600px">Cassava peel is our first ingredient, not our last. Once Phase 1 meets its targets, the same drying and milling line will take other agro-processing co-products whose seasons fill the year, such as pineapple residue and brewery spent grain. Each new ingredient gets its own specification and buyer sign-off before sale.</p>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px">
+<li style="border-top: 3px solid #A8432B; padding-top: 19px; display: flex; flex-direction: column; gap: 4px"><span data-en="NOW" data-fr="AUJOURD'HUI" style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #A8432B">NOW</span><span data-en="Cassava peel" data-fr="Épluchure de manioc" style="font-size: 18px; font-weight: 700">Cassava peel</span></li>
+<li style="border-top: 2px solid rgba(23,20,15,0.25); padding-top: 20px; display: flex; flex-direction: column; gap: 4px"><span data-en="NEXT" data-fr="ENSUITE" style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #6B6257">NEXT</span><span data-en="Pineapple residue" data-fr="Résidus d'ananas" style="font-size: 18px; font-weight: 700">Pineapple residue</span></li>
+<li style="border-top: 2px solid rgba(23,20,15,0.25); padding-top: 20px; display: flex; flex-direction: column; gap: 4px"><span data-en="NEXT" data-fr="ENSUITE" style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #6B6257">NEXT</span><span data-en="Brewery spent grain" data-fr="Drêches de brasserie" style="font-size: 18px; font-weight: 700">Brewery spent grain</span></li>
+</ol>
+<p data-en="Roadmap, gated on Phase 1 results" data-fr="Feuille de route, conditionnée aux résultats de la phase 1" style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: #6B6257">Roadmap, gated on Phase 1 results</p>
 </div>
 </div>
 </section>
@@ -261,30 +271,47 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 </section>
 <section aria-labelledby="h-about">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
-<p data-en="07 / ABOUT" data-fr="07 / QUI SOMMES-NOUS" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">07 / ABOUT</p>
+<p data-en="08 / ABOUT" data-fr="08 / QUI SOMMES-NOUS" style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">08 / ABOUT</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<h2 data-en="We exist so no peel goes to waste." data-fr="Nous existons pour qu'aucune épluchure ne soit perdue." id="h-about" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">We exist so no peel goes to waste.</h2>
-<p data-en="DDLab is a circular feed company. We turn cassava peel into feed, so it stops being dumped and burned." data-fr="DDLab est une entreprise d'alimentation animale circulaire. Nous transformons les épluchures de manioc en aliment, pour qu'elles ne soient plus jetées ni brûlées." style="margin: 0; color: #554C42; max-width: 580px">DDLab is a circular feed company. We turn cassava peel into feed, so it stops being dumped and burned.</p>
+<h2 data-en="We exist so every peel finds a use." data-fr="Nous existons pour que chaque épluchure trouve un usage." id="h-about" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">We exist so every peel finds a use.</h2>
+<p data-en="We are a circular feed company. We turn Côte d'Ivoire's agro-processing co-products into tested, traceable feed ingredients, starting with cassava peel." data-fr="Nous sommes une entreprise d'alimentation animale circulaire. Nous transformons les co-produits agro-industriels ivoiriens en ingrédients testés et traçables, en commençant par l'épluchure de manioc." style="margin: 0; color: #554C42; max-width: 580px">We are a circular feed company. We turn Côte d'Ivoire's agro-processing co-products into tested, traceable feed ingredients, starting with cassava peel.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-suppliers" id="suppliers" style="background: #E2B76A; color: #17140F; position: relative; isolation: isolate; overflow: hidden">
+<svg aria-hidden="true" fill="none" height="260" stroke="#C9902E" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" style="position: absolute; z-index: -1; right: -40px; bottom: -60px" viewbox="0 0 40 40" width="260"><path d="M4 31 C 6 13, 22 4, 32 10 C 40 15, 34 29, 24 28 C 16 27, 17 17, 24 17 C 28 17, 29 22, 26 23"></path></svg>
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(80px, 9vw, 128px) clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 24px">
+<h2 data-en="Attiéké processors: your peels have a price." data-fr="Transformateurs d'attiéké : vos épluchures ont un prix." id="h-suppliers" style="margin: 0; font-weight: 700; font-size: clamp(30px, 3.8vw, 52px); line-height: 1.2; letter-spacing: -0.01em; max-width: 880px">Attiéké processors: your peels have a price.</h2>
+<p data-en="We buy your fresh cassava peels, collected on site and paid on every delivery. Fewer piles to manage, extra income." data-fr="Nous achetons vos épluchures de manioc fraîches, collectées sur place, payées à chaque livraison. Moins de tas à gérer, un revenu en plus." style="margin: 0; font-size: 18px; max-width: 600px">We buy your fresh cassava peels, collected on site and paid on every delivery. Fewer piles to manage, extra income.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding-top: 8px">
+<a class="btn" data-en="Become a supplier" data-fr="Devenir fournisseur" href="https://wa.me/2250701597560" rel="noopener" style="background: #17140F; color: #FFF8EE; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px" target="_blank">Become a supplier</a>
+<span data-en="WhatsApp: +225 07 01 59 75 60" data-fr="WhatsApp : +225 07 01 59 75 60" style="font-size: 15px; font-weight: 500">WhatsApp: +225 07 01 59 75 60</span>
 </div>
 </div>
 </section>
 <section aria-labelledby="h-contact" id="contact" style="border-top: 1px solid rgba(23,20,15,0.12)">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 32px 64px">
-<p style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">08 / CONTACT</p>
+<p style="flex: 1 1 200px; max-width: 260px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6B6257">09 / CONTACT</p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 56px">
 <h2 data-en="Let's talk." data-fr="Parlons-en." id="h-contact" style="margin: 0; font-weight: 700; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.15; letter-spacing: -0.01em">Let's talk.</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
 <div style="background: #FFF8EE; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
-<span data-en="Feed mills · Sales team" data-fr="Provenderies · Équipe commerciale" style="font-size: 20px; font-weight: 700">Feed mills · Sales team</span>
-<span data-en="Specifications, pricing, samples." data-fr="Fiche technique, prix, échantillon." style="color: #554C42">Specifications, pricing, samples.</span>
-<span style="display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px"><a href="mailto:sales@ddlab.dev" style="color: #17140F">sales@ddlab.dev</a><span style="color: #554C42">WhatsApp [+225 00 00 00 00 00]</span></span>
-<a class="btn" data-en="Request a sample" data-en-attr-href="mailto:sales@ddlab.dev?subject=Sample%20request" data-fr="Demander un échantillon" data-fr-attr-href="mailto:sales@ddlab.dev?subject=Demande%20d%27%C3%A9chantillon" href="mailto:sales@ddlab.dev?subject=Sample%20request" style="margin-top: 8px; background: #17140F; color: #FFF8EE; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request a sample</a>
+<span data-en="Feed mills" data-fr="Provenderies" style="font-size: 20px; font-weight: 700">Feed mills</span>
+<span data-en="Specifications, pricing and samples." data-fr="Spécifications, prix et échantillons." style="color: #554C42">Specifications, pricing and samples.</span>
+<span style="display: flex; flex-direction: column; gap: 2px; font-size: 15px"><a href="mailto:hello@ddlab.dev" style="color: #17140F">hello@ddlab.dev</a><a href="https://wa.me/2250701597560" rel="noopener" style="color: #554C42" target="_blank">WhatsApp +225 07 01 59 75 60</a></span>
+<a class="btn" data-en="Request a sample" data-fr="Demander un échantillon" href="mailto:hello@ddlab.dev?subject=Sample%20request" style="margin-top: auto; background: #17140F; color: #FFF8EE; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Request a sample</a>
 </div>
-<div id="investors" style="background: #FFF8EE; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<div style="background: #FFF8EE; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<span data-en="Suppliers" data-fr="Fournisseurs" style="font-size: 20px; font-weight: 700">Suppliers</span>
+<span data-en="Sell us your cassava peel." data-fr="Vendez-nous vos épluchures de manioc." style="color: #554C42">Sell us your cassava peel.</span>
+<span style="font-size: 15px"><a href="https://wa.me/2250701597560" rel="noopener" style="color: #17140F" target="_blank">WhatsApp +225 07 01 59 75 60</a></span>
+<a class="btn" data-en="Become a supplier" data-fr="Devenir fournisseur" href="https://wa.me/2250701597560" rel="noopener" style="margin-top: auto; background: #C9902E; color: #17140F; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px" target="_blank">Become a supplier</a>
+</div>
+<div id="partners" style="background: #FFF8EE; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
 <span data-en="Partners" data-fr="Partenaires" style="font-size: 20px; font-weight: 700">Partners</span>
-<span data-en="For investors, funders and industry partners." data-fr="Pour les investisseurs, bailleurs et partenaires industriels." style="color: #554C42">For investors, funders and industry partners.</span>
-<span style="font-size: 15px"><a href="mailto:partners@ddlab.dev" style="color: #17140F">partners@ddlab.dev</a></span>
-<a class="btn" data-en="Get in touch" data-en-attr-href="mailto:partners@ddlab.dev?subject=Partnership" data-fr="Nous contacter" data-fr-attr-href="mailto:partners@ddlab.dev?subject=Partenariat" href="mailto:partners@ddlab.dev?subject=Partnership" style="margin-top: 8px; background: #A8432B; color: #FFF8EE; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Get in touch</a>
+<span data-en="Investors, funders and industry partners." data-fr="Investisseurs, bailleurs et partenaires industriels." style="color: #554C42">Investors, funders and industry partners.</span>
+<span style="font-size: 15px"><a href="mailto:hello@ddlab.dev" style="color: #17140F">hello@ddlab.dev</a></span>
+<a class="btn" data-en="Get in touch" data-fr="Nous contacter" href="mailto:hello@ddlab.dev?subject=Partnership" style="margin-top: auto; background: #A8432B; color: #FFF8EE; text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; padding: 16px 30px; border-radius: 999px">Get in touch</a>
 </div>
 </div>
 </div>
@@ -292,16 +319,17 @@ video.hero-vid::-webkit-media-controls,video.hero-vid::-webkit-media-controls-st
 </section>
 <footer style="border-top: 1px solid rgba(23,20,15,0.14)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 48px clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 48px; justify-content: space-between; font-size: 13px; letter-spacing: 0.04em; color: #6B6257">
-<span style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" fill="none" height="22" stroke="#C9902E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 40 40" width="22"><path d="M4 31 C 6 13, 22 4, 32 10 C 40 15, 34 29, 24 28 C 16 27, 17 17, 24 17 C 28 17, 29 22, 26 23"></path></svg><span style="font-weight: 700; color: #17140F; letter-spacing: 0.08em; font-size: 15px">DDLab Ivoire SARL</span>  ·  RCCM [CI-ABJ-0000-B-00000]  ·  Abidjan, Côte d'Ivoire</span>
-<a href="mailto:sales@ddlab.dev" style="color: #554C42; text-decoration: none">sales@ddlab.dev</a>
-<a data-en="Part of DDLab · ddlab.dev ↗" data-fr="Une entreprise du groupe DDLab · ddlab.dev ↗" href="https://www.ddlab.dev" rel="noopener" style="color: #554C42; text-decoration: none" target="_blank">Part of DDLab · ddlab.dev ↗</a>
-<span data-en="Figures: ILRI, Ecofin, Ministry of Animal Resources · Images are illustrative" data-fr="Chiffres : ILRI, Ecofin, ministère des Ressources animales · Images à titre d'illustration" style="flex-basis: 100%; font-size: 12px; line-height: 1.7">Figures: ILRI, Ecofin, Ministry of Animal Resources · Images are illustrative</span>
+<span style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" fill="none" height="22" stroke="#C9902E" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 40 40" width="22"><path d="M4 31 C 6 13, 22 4, 32 10 C 40 15, 34 29, 24 28 C 16 27, 17 17, 24 17 C 28 17, 29 22, 26 23"></path></svg><span style="font-weight: 700; color: #17140F; letter-spacing: 0.08em; font-size: 15px">DDLab Ivoire SARL</span>· Abidjan</span>
+<a href="mailto:hello@ddlab.dev" style="color: #554C42; text-decoration: none">hello@ddlab.dev</a>
+<a href="https://wa.me/2250701597560" rel="noopener" style="color: #554C42; text-decoration: none" target="_blank">+225 07 01 59 75 60</a>
+<a data-en="A DDLab venture: ddlab.dev ↗" data-fr="Un projet DDLab : ddlab.dev ↗" href="https://www.ddlab.dev" rel="noopener" style="color: #554C42; text-decoration: none" target="_blank">A DDLab venture: ddlab.dev ↗</a>
+<span style="flex-basis: 100%; font-size: 12px; line-height: 1.7"><span data-en="Sources: " data-fr="Sources : ">Sources: </span><a data-en="cassava output 2024/25" data-fr="production de manioc 2024/25" href="https://incotedivoire.net/article-flash/C%C3%B4te%20d%E2%80%99Ivoire%E2%80%99s%20Food%20Crop%20Production%20Tops%2021%20Million%20Tonnes,%20Driven%20by%20Cassava%20and%20Yam" rel="noopener" style="color: #6B6257" target="_blank">cassava output 2024/25</a><span>, </span><a data-en="self-sufficiency target" data-fr="objectif d'autosuffisance" href="https://www.foodbusinessmea.com/cote-divoire-eases-import-taxes-on-animal-feed-to-boost-livestock-meat-production/" rel="noopener" style="color: #6B6257" target="_blank">self-sufficiency target</a><span>, </span><a data-en="broiler trial" data-fr="essai poulets de chair" href="https://agris.fao.org/search/en/records/67236043b605bda15e0aca89" rel="noopener" style="color: #6B6257" target="_blank">broiler trial</a><span data-en=", published research for HQCP quality figures · Images are illustrative" data-fr=", recherche publiée pour les chiffres de qualité HQCP · Images à titre d'illustration">, published research for HQCP quality figures · Images are illustrative</span></span>
 </div>
 </footer>
 </div>
 <script>
 (function(){
-  var KEY='ddlab-feed-lang', titles={"en": "DDLab Feed · Circular feed ingredients from Côte d'Ivoire", "fr": "DDLab Feed · Alimentation animale circulaire en Côte d'Ivoire"};
+  var KEY='ddlab-feed-lang', titles={"en": "DDLab Feed · Local feed ingredients from Côte d'Ivoire", "fr": "DDLab Feed · Ingrédients locaux pour l'alimentation animale"};
   function apply(lang){
     document.documentElement.lang=lang;
     document.title=titles[lang];
